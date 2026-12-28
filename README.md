@@ -19,52 +19,7 @@ I design and deploy end-to-end **LLM, RAG and Agentic AI** systems, turning AI r
 
 ---
 
-## 💼 Experience
-
-### AI Researcher · Coding Jr
-*9 months · 2025 – 2026*
-
-- Built LLM-powered autonomous agents, cutting manual task execution time by **40%**
-- Improved response accuracy by **30%** through prompt engineering
-- Deployed RAG pipelines, raising context-relevant response accuracy by **35%**
-- Improved output reliability by **25%** and reduced incorrect responses by **20%**
-
-### Business Analytics Trainee · Internshala Trainings
-*Jan 2025 – Mar 2025*
-
-- Built BI dashboards in Excel, SQL and Power BI
-- Automated ETL pipelines with data validation, cutting manual reporting time by about **60%**
-- Led a capstone BI simulation across finance, operations and marketing
-
----
-
-## 📌 Featured Projects
-
-### 🧑‍💼 Agentic AI HR Management System
-An LLM agent that runs HR workflows end to end through custom MCP tools and REST APIs.
-- One prompt handles onboarding: record creation, offer email and ticket generation
-- Raises, tracks and resolves IT/HR support tickets
-
-`MCP` `Python` `REST APIs` `LLM` `Gmail SMTP`
-
-### 🚗 Car Damage Detection
-Deep learning app that classifies front and rear vehicle images into 6 categories (Normal, Breakage, Crushed).
-- Achieved **75%+ accuracy**
-- Drag-and-drop Streamlit app for real-time prediction
-
-`Python` `CNN` `Transfer Learning` `TensorFlow/PyTorch` `Streamlit`
-
-### 💳 Credit Risk Model for NBFC
-Explainable model that predicts loan default probability.
-- **72% AUC-ROC**
-- CIBIL-style scorecard: Poor / Average / Good / Excellent
-- Streamlit app for loan officers
-
-`Python` `Logistic Regression` `XGBoost` `LightGBM` `Streamlit`
-
----
-
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -91,14 +46,4 @@ Explainable model that predicts loan default probability.
 <summary><b>More: Evaluation, Security, Gateways and Delivery</b></summary>
 <br>
 
-- **Evaluation & Observability:** DeepEval, RAGAS, LLM-as-a-Judge, LangSmith, Pydantic Logfire, Cost Tracking
-- **AI Security:** NeMo Guardrails, Guardrails AI, Bedrock Guardrails, Prompt Injection Defense, PII Redaction, Red Teaming (PyRIT)
-- **LLM Gateways:** Portkey, Bifrost, Semantic Caching, Rate Limiting, Circuit Breakers
-- **Developer Tools:** Git, GitHub, Claude Code, Google Antigravity
-- **Client & Delivery:** Requirements Gathering, SOW, Stakeholder Communication, UAT, Jira, Scrum
-
-</details>
-
----
-
-<p align="center">⭐ Open to collaborating on GenAI and Agentic AI projects</p>
+- **Evaluation & Observability:** DeepEval, RAGAS,
