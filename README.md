@@ -1,10 +1,6 @@
-## Hi there 👋
-
 <div align="center">
 
-# 👋 Hi, I'm Alok!
-
-### AI Researcher | Generative AI Engineer
+<img src="./header.svg" width="100%" alt="Alok Ranjan - AI Researcher and Generative AI Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+Agentic+AI;Deep+Learning+%7C+NLP+%7C+MLOps" alt="Typing SVG" />
 
@@ -27,35 +23,52 @@ Visionary AI Researcher and Generative AI Engineer focused on designing and depl
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ How I Build AI Systems
 
-### Programming & Analytics
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<img src="./pipeline.svg" width="100%" alt="Query to retriever to LLM to agent tools to answer" />
 
-### Machine Learning & Deep Learning
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189B59?style=for-the-badge)
+---
 
-### Generative AI & LLMs
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![RAG](https://img.shields.io/badge/RAG-00A67D?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-7B2FF7?style=for-the-badge)
+## 🛠️ Technical Skills
 
-### Cloud & Deployment
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+### Programming Languages
+**Python**, **SQL**
+
+### Generative AI and LLMs
+**Large Language Models (LLMs)**, OpenAI, Anthropic Claude, Google Gemini, Groq, Hugging Face, **Prompt Engineering**, **Context Engineering**, Structured Outputs, **Tool Calling**, Multimodal AI
+
+### Agentic AI
+**LangGraph**, **LangChain**, Pydantic AI, Google Agent Development Kit (ADK), **Multi-Agent Systems**, **Model Context Protocol (MCP)**, Human-in-the-Loop (HITL), Agent Memory, Deep Agents, Agent Harness Engineering
+
+### RAG and Vector Search
+**Retrieval-Augmented Generation (RAG)**, **Agentic RAG**, Corrective RAG (CRAG), Self-RAG, **Hybrid Search**, Reranking, Embeddings, Chunking Strategies, Pinecone, Qdrant, FAISS
+
+### Backend Development
+**FastAPI**, REST APIs, Pydantic, Asyncio, WebSockets, Server-Sent Events (SSE), Streamlit, Pytest, Authentication, API Keys
+
+### Databases
+**PostgreSQL**, MySQL, Redis
+
+### LLM Gateways and Performance
+Portkey AI Gateway, Bifrost, **Semantic Caching**, Rate Limiting, Retries, Circuit Breakers
+
+### Evaluation and Observability
+**DeepEval**, **RAGAS**, LLM-as-a-Judge, **LangSmith**, Pydantic Logfire, Tracing, Token and Cost Tracking
+
+### AI Security and Guardrails
+NVIDIA NeMo Guardrails, Guardrails AI, Amazon Bedrock Guardrails, **Prompt Injection Defense**, PII Detection and Redaction, AI Red Teaming (PyRIT), LLM Security
+
+### Cloud and DevOps
+**AWS**, **Google Cloud Platform (GCP)**, Vertex AI (Gemini Enterprise Agent Platform), DigitalOcean, Render, **Docker**, GitHub Actions, CI/CD, IAM
+
+### Machine Learning and Data Science
+**Machine Learning**, **Deep Learning**, Natural Language Processing (NLP), Scikit-learn, TensorFlow, PyTorch, XGBoost, LightGBM, Pandas, NumPy, Matplotlib, Seaborn, Power BI, Exploratory Data Analysis (EDA)
+
+### Developer Tools
+Git, GitHub, Claude Code, Google Antigravity
+
+### Client and Delivery Skills
+Requirements Gathering, Client Discovery, Statement of Work (SOW), Stakeholder Communication, User Acceptance Testing (UAT), Jira, Scrum
 
 ---
 
@@ -136,6 +149,10 @@ Visionary AI Researcher and Generative AI Engineer focused on designing and depl
 
 <a href="https://github.com/AlokAI99">
 <img src="https://img.shields.io/badge/GitHub-AlokAI99-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/alok-ranjan-4855a024a">
+<img src="https://img.shields.io/badge/LinkedIn-Alok%20Ranjan-0A66C2?style=for-the-badge" />
 </a>
 
 <br/><br/>
