@@ -2,13 +2,9 @@
   <img src="header.svg" width="100%" alt="Alok Ranjan">
 </p>
 
-## 🚀 About Me
-
-## 🚀 About Me
-
-I'm an AI Researcher from **IIT Patna** who enjoys turning research ideas into working products. My focus is **Generative AI**: agents that automate workflows and RAG pipelines that give grounded, context-aware answers.
-
-From an agentic HR system to credit risk models, I like solving problems end to end, from data to deployment.
+<p align="center">
+  <img src="about.svg" width="100%" alt="About me: AI agents and RAG systems">
+</p>
 
 ---
 
