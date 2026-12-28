@@ -13,13 +13,9 @@
 
 # 👨‍💻 About Me
 
-Visionary AI Researcher and Generative AI Engineer focused on designing and deploying end-to-end LLM and RAG systems.
+I work across Generative AI, Agentic AI, LLM Engineering, and AI infrastructure. My focus is designing intelligent agents, developing advanced RAG architectures, and transforming complex technical challenges into practical AI solutions.
 
-- 🤖 Building autonomous AI agents and LLM-powered applications.
-- 🧠 Exploring RAG, prompt engineering, and Transformer architectures.
-- 🔎 Interested in vector databases, hybrid search, and knowledge retrieval.
-- ☁️ Working with AWS, FastAPI, Docker, and scalable AI deployment.
-- 🎯 Goal: Turn AI research into practical, production-ready solutions.
+I’m driven by innovation, continuous learning, and building technology that makes a meaningful difference.
 
 ---
 
