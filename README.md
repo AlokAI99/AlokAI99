@@ -20,16 +20,11 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-| Area | Skills |
-|---|---|
-| **Languages** | Python, SQL |
-| **GenAI & LLMs** | OpenAI, Claude, Gemini, Llama 3, Groq, Hugging Face, Prompt & Context Engineering, Tool Calling, Structured Outputs, Multimodal AI |
-| **Agentic AI** | LangGraph, LangChain, Pydantic AI, Google ADK, MCP, Multi-Agent Systems, Agent Memory, Human-in-the-Loop |
-| **RAG & Search** | Agentic RAG, CRAG, Self-RAG, Hybrid Search, Reranking, Pinecone, Qdrant, FAISS |
-| **ML & Deep Learning** | Scikit-learn, XGBoost, LightGBM, TensorFlow, PyTorch, Keras, CNN, LSTM, Transformers, NLP |
-| **Data & Analytics** | Pandas, NumPy, PySpark, Matplotlib, Seaborn, Power BI, Tableau, Excel |
-| **Backend & Databases** | FastAPI, REST APIs, WebSockets, SSE, Asyncio, Pytest, PostgreSQL, MySQL, Redis |
-| **Cloud & DevOps** | AWS (S3, Lambda, SageMaker, IAM), GCP, Vertex AI, DigitalOcean, Render, Docker, GitHub Actions, CI/CD |
+<p align="center">
+  <img src="skills.svg" width="100%" alt="Technical skills: Python, SQL, LLMs, Agentic AI, RAG, FastAPI, AWS, Docker, Machine Learning">
+</p>
+
+---bda, SageMaker, IAM), GCP, Vertex AI, DigitalOcean, Render, Docker, GitHub Actions, CI/CD |
 
 <details>
 <summary><b>More: Evaluation, Security, Gateways and Delivery</b></summary>
