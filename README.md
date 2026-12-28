@@ -10,12 +10,11 @@
 
 ## 🚀 About Me
 
-I design and deploy end-to-end **LLM, RAG and Agentic AI** systems, turning AI research into production-ready, scalable solutions.
+## 🚀 About Me
 
-- 🤖 Building autonomous AI agents with LangGraph, LangChain and MCP
-- 🔍 Working on RAG: hybrid search, reranking and vector databases
-- 🧠 Skilled in Deep Learning, NLP, Transformers and LLM fine-tuning (LoRA/QLoRA)
-- ☁️ Deploying with FastAPI, Docker and AWS
+I'm an AI Researcher from **IIT Patna** who enjoys turning research ideas into working products. My focus is **Generative AI**: agents that automate workflows and RAG pipelines that give grounded, context-aware answers.
+
+From an agentic HR system to credit risk models, I like solving problems end to end, from data to deployment.
 
 ---
 
