@@ -1,3 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technical Skills</title>
+<style>body{margin:0;background:#050508}</style>
+</head>
+<body>
+
 <section class="skills-section" id="skills">
   <div class="skills-bg" aria-hidden="true">
     <svg class="sk-art" viewBox="0 0 100 100" style="left:3%;top:4%;width:130px;animation-delay:-0s"><rect x="25" y="25" width="50" height="50" rx="6"/><rect x="38" y="38" width="24" height="24" rx="3"/><path d="M35 25V10M50 25V10M65 25V10M35 90V75M50 90V75M65 90V75M25 35H10M25 50H10M25 65H10M90 35H75M90 50H75M90 65H75"/></svg>
@@ -237,3 +247,6 @@ new IntersectionObserver(([entry]) => {
 }).observe(section);
 })();
 </script>
+
+</body>
+</html>
