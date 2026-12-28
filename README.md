@@ -21,13 +21,5 @@
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 <p align="center">
-  <img src="skills.svg" width="100%" alt="Technical skills: Python, SQL, LLMs, Agentic AI, RAG, FastAPI, AWS, Docker, Machine Learning">
+  <img src="skills.svg" width="100%" alt="Technical Skills">
 </p>
-
----bda, SageMaker, IAM), GCP, Vertex AI, DigitalOcean, Render, Docker, GitHub Actions, CI/CD |
-
-<details>
-<summary><b>More: Evaluation, Security, Gateways and Delivery</b></summary>
-<br>
-
-- **Evaluation & Observability:** DeepEval, RAGAS,
